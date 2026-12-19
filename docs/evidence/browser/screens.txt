@@ -1,0 +1,16 @@
+play {"mode":"play","x":[],"overflow":0}
+growth {"mode":"book","x":[],"overflow":0}
+bag {"mode":"book","x":[],"overflow":0}
+manuals {"mode":"book","x":[],"overflow":0}
+skills {"mode":"book","x":[],"overflow":0}
+alchemy {"mode":"book","x":[],"overflow":0}
+journal {"mode":"book","x":[],"overflow":0}
+map {"mode":"book","x":[["BUTTON","map-place selected",10],["BUTTON","map-place ",10],["BUTTON","map-place ",10],["BUTTON","map-place ",16],["BUTTON","map-place ",10],["BUTTON","map-place ",16],["BUTTON","map-place ",10]],"overflow":0}
+pause {"mode":"pause","x":[],"overflow":0}
+saves {"mode":"saves","x":[],"overflow":0}
+near {"mode":"play","x":[],"overflow":0}
+elder {"mode":"talk","x":[],"overflow":0}
+instructor {"mode":"talk","x":[],"overflow":0}
+apothecary {"mode":"talk","x":[],"overflow":0}
+shop {"mode":"shop","x":[],"overflow":0}
+PASS · console errors 0, warnings 0

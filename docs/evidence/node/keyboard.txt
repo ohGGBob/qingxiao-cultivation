@@ -1,0 +1,14 @@
+new 0 0 0 32 [ 0, 29.11, 121 ]
+accepted 1 0 18 32 [ 0, 29.11, 114.13 ]
+harvest 2 0 72 41 [ -79.89, 9.91, 45.04 ]
+wolf 3 0 141 63 [ -101.29, 7.17, 29.61 ]
+foundation 3 1 21 21 [ -101.29, 7.17, 29.61 ]
+over-ruins 3 1 21 21 [ 89.36, 55.47, -150.86 ]
+inspected 4 1 63 40 [ 89.43, 14, -150.91 ]
+phase-two 4 1 63 40 [ 86.67, 14.09, -179.51 ]
+defeated 5 1 311 155 [ 86.75, 14.09, -178.75 ]
+reward 6 1 531 281 [ 0, 29.11, 113.94 ]
+restored 6 1 531 281 [ 0, 29.11, 113.94 ]
+PASS · keyboard menu focus changes 126 K chain and L charged attack
+PASS · uninterrupted simulation through all five stages and title restore
+Node-only simulation · native capture, release and audio-device attempts 0

@@ -1,0 +1,2 @@
+PASS · simulated draw failure stops controls and updates. Active game saved, export fallback offered on storage denial, early retry available.
+Node-only simulation · native capture, release and audio-device attempts 0

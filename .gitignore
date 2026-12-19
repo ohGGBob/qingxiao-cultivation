@@ -1,0 +1,14 @@
+node_modules/
+/release/*
+!/release/青霄问道-离线游玩.zip
+.qa/
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

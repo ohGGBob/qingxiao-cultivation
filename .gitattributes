@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.zip binary
+dist/** linguist-generated=true
+play/*.html linguist-generated=true
+docs/evidence/** linguist-generated=true

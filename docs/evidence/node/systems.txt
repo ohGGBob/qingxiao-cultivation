@@ -1,0 +1,8 @@
+PASS · insufficient balance / materials / full health preserve state
+PASS · collected three dew, defeated wolf, brewed and spent foundation pill 21 21
+PASS · ordered quest, side stories, learning and duplicate reward checks
+PASS · swap relics preserves health fraction, potion cooldown, trade, affinity
+PASS · valid snapshot, corrupt primary fallback, malformed save and disabled storage
+PASS · exploration before accepting still completes the five stages
+PASS · all five realm transitions with test supplies, final cap
+PASS · landing around the clearance threshold 360

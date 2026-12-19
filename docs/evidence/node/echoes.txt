@@ -1,0 +1,7 @@
+echo 1 boss 0 max 1510 player 379 best 14
+echo 1 boss 0 max 1510 player 379 best 13
+echo 2 boss 0 max 2220 player 429 best 16.6
+echo 3 boss 0 max 3080 player 625 best 15.1
+echo 4 boss 0 max 4430 player 775 best 15.3
+PASS · challenge gates, flight exit, saved trial, all tiers, no duplicated rewards
+Node-only simulation · native capture, release and audio-device attempts 0

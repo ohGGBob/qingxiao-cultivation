@@ -1,0 +1,129 @@
+{
+  "engine": "Node in-memory, no browser or system input",
+  "started": "2026-12-19T11:00:51.692Z",
+  "revision": "0a8f1b3522cf02d0724b463d851aa964bad9def960314d433e86cb87676359c9",
+  "runs": [
+    {
+      "test": "systems",
+      "pass": true,
+      "ms": 1005,
+      "logSha256": "728ae8b73d215cd9e03a539da7aa639cf2d8a003ca19fcccc5c43d076472ab66"
+    },
+    {
+      "test": "input",
+      "pass": true,
+      "ms": 830,
+      "logSha256": "d51528bcc7fdda459ffdabba4c1437ac55aeb76d7b4ffa52beca6ff69d99b715"
+    },
+    {
+      "test": "flow",
+      "pass": true,
+      "ms": 8308,
+      "logSha256": "355c15f7b65028e44048dafb67e7ca9c02f09adca748a0a86ad598e305caae48"
+    },
+    {
+      "test": "portability",
+      "pass": true,
+      "ms": 12716,
+      "logSha256": "7a3b87633912d761c891407758c2fc58da4368349b5b222ef733973d34773448"
+    },
+    {
+      "test": "recovery",
+      "pass": true,
+      "ms": 7855,
+      "logSha256": "834e60aac792548916c45f2728b771bb42634bc26a19f2b613cb176801d6da6d"
+    },
+    {
+      "test": "terrain",
+      "pass": true,
+      "ms": 8299,
+      "logSha256": "d2dd4a95b9cdd393c534c4311dad206a92540ebeb249b7a7c0c29eb8de0046b9"
+    },
+    {
+      "test": "roofs",
+      "pass": true,
+      "ms": 8198,
+      "logSha256": "50502d35a42d01a3f40c4470fd8727a4892aa4ca69438d85335bd5c8f3fa8ed2"
+    },
+    {
+      "test": "ecology",
+      "pass": true,
+      "ms": 8589,
+      "logSha256": "9fb1ac6a4cd26e16a04615ec14585b460c98c44111b8034ec53fd41cc2dc54fe"
+    },
+    {
+      "test": "duels-node",
+      "pass": true,
+      "ms": 9173,
+      "logSha256": "dc173324fdfbc26924aca50f6022b7736f9295f2475464cc6ee9011f74566dd5"
+    },
+    {
+      "test": "side-node",
+      "pass": true,
+      "ms": 8438,
+      "logSha256": "52c7dd87080968540140b4b65c9ea5f73f9e64e37c617f78549b344be8296d66"
+    },
+    {
+      "test": "campaign",
+      "pass": true,
+      "ms": 10166,
+      "logSha256": "b7367fa480ecb383d0108a78e8b20577b756f19088507c92b9a8a0be8b6d4493"
+    },
+    {
+      "test": "keyboard",
+      "pass": true,
+      "ms": 9980,
+      "logSha256": "6a117aaf087cf255166f9c3670ed896422a9b822afdb2e05dc751126ee93f8ac"
+    },
+    {
+      "test": "ascension",
+      "pass": true,
+      "ms": 10316,
+      "logSha256": "3f27c12a041faca2e622aaaa21647681264672151be4f4db64a29118e6839c46"
+    },
+    {
+      "test": "echoes",
+      "pass": true,
+      "ms": 11976,
+      "logSha256": "9597a6a670cbeb56d4a3a2f00afc4fa07e18aa15a5c57b8f8646e2d64951aa2e"
+    },
+    {
+      "test": "vistas",
+      "pass": true,
+      "ms": 8819,
+      "logSha256": "582b4302620d25e11acf3956788a91e45e8e959b174a3120a5275f48b86e838d"
+    },
+    {
+      "test": "lamp-clearance",
+      "pass": true,
+      "ms": 8021,
+      "logSha256": "2565d78afc59ccd50eba961d43bd163e34771df020d43a328c5726b66a2b792c"
+    },
+    {
+      "test": "lantern",
+      "pass": true,
+      "ms": 10421,
+      "logSha256": "262acd98b9edf901c0432d4f903970166a2cab51a9e1370cd74965f94520ab60"
+    },
+    {
+      "test": "pose-qa",
+      "pass": true,
+      "ms": 8976,
+      "logSha256": "2e9b902846b3c1bdace80831bca3d7a3786b96bf7b4bbd7b0929ca35d49a7038"
+    },
+    {
+      "test": "footwork",
+      "pass": true,
+      "ms": 8250,
+      "logSha256": "ae2b2e2ce30c74de2ab3c8876553ae40d5042d346155767e61f8febcbfb1f4a4"
+    },
+    {
+      "test": "item-art",
+      "pass": true,
+      "ms": 1481,
+      "logSha256": "064a8e8a4f6d8c6922b81a0ef498ba1cce168c6f7765c6f9261775f0b658deb1"
+    }
+  ],
+  "planned": 20,
+  "updated": "2026-12-19T11:03:33.702Z"
+}

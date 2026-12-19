@@ -1,0 +1,15 @@
+*{box-sizing:border-box}body{overflow:hidden;user-select:none;font-family:"Microsoft YaHei","Noto Sans SC",sans-serif}
+#view,#ui,#boot{position:fixed;inset:0;width:100%;height:100%;outline:0}
+#ui{pointer-events:none}
+#boot:not([hidden]){display:grid;align-content:center;justify-items:center;gap:1em;background:radial-gradient(ellipse at 45% 52%,#274d54,#0c1d29);letter-spacing:.48em;font:36px "STKaiti",serif}
+#boot{z-index:120}
+#boot .recovery{max-width:min(90vw,540px);padding:32px;border:1px solid #e4c78399;background:#102837b8;text-align:center;letter-spacing:.05em;font:16px/1.8 var(--sans)}
+#boot .recovery h1{font:39px var(--kai);color:#ffe2a1;letter-spacing:.22em}
+#boot .recovery p{color:#f8f3da}
+#boot .recovery .progress{color:#acf1e9;font-size:15px}
+#boot .recovery button{margin:8px;background:#f2e4bf;color:#153b40}
+#boot .recovery button.primary{background:#1e5154;color:#fff3c6}
+#boot small{font-size:14px;color:#d2b479}
+#boot .circle{transform-origin:center;animation:enter-rotation 9s linear infinite}
+#boot>div{font:clamp(40px,4vw,70px) "STXingkai","STKaiti","KaiTi",serif;letter-spacing:.18em;color:#fff2c8}
+@keyframes enter-rotation{to{transform:rotate(360deg)}}

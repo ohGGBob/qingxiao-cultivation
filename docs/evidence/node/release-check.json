@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-19T12:24:51.889Z",
+  "sourceFiles": 136,
+  "releaseFiles": 8,
+  "htmlBytes": 1011661,
+  "htmlSha256": "7544f1103e17d8c3a679f8ebb5535c6e15dd1cbd4685743f9afe9fc613da26ad",
+  "inlineSyntax": true,
+  "standaloneReferences": true,
+  "serverReferences": true,
+  "bootCheck": {
+    "noWebGLFallback": true,
+    "requests": 2,
+    "sampleRate": 22050,
+    "stereoFrames": 1227130,
+    "peak": 0.37882545590400696,
+    "desktopAndNetworkCalls": 0
+  }
+}

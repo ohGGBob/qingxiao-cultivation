@@ -1,0 +1,46 @@
+started {
+  state: 'running',
+  voices: 39,
+  events: 5,
+  peak: 0.021363932639360428,
+  loops: 4,
+  wind: 0.005417105741798878,
+  stream: 0,
+  bamboo: 0,
+  master: 0.30870336294174194
+}
+valley {
+  state: 'running',
+  voices: 39,
+  events: 16,
+  peak: 0.07241537421941757,
+  loops: 4,
+  wind: 0.06634902209043503,
+  stream: 0.20225565135478973,
+  bamboo: 0.12977507710456848,
+  master: 0.5699999928474426
+}
+stress peak 0.5707542896270752 {
+  state: 'running',
+  voices: 39,
+  events: 97,
+  peak: 0.1547471582889557,
+  loops: 4,
+  wind: 0.061535924673080444,
+  stream: 0.20803740620613098,
+  bamboo: 0.130391925573349,
+  master: 0.5699999928474426
+}
+muted {
+  state: 'running',
+  voices: 39,
+  events: 98,
+  peak: 0,
+  loops: 4,
+  wind: 0.024083314463496208,
+  stream: 0.08704355359077454,
+  bamboo: 0.05428310111165047,
+  master: 0
+}
+PASS · unmuted
+PASS · console errors 0, warnings 0

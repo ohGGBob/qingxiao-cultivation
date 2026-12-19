@@ -1,0 +1,167 @@
+[
+  {
+    "label": "new",
+    "t": 0.07,
+    "stage": 0,
+    "realm": 0,
+    "xp": 0,
+    "coins": 32,
+    "hp": 252,
+    "boss": 1320,
+    "position": [
+      0,
+      29.11,
+      121
+    ]
+  },
+  {
+    "label": "accepted",
+    "t": 1.12,
+    "stage": 1,
+    "realm": 0,
+    "xp": 18,
+    "coins": 32,
+    "hp": 252,
+    "boss": 1320,
+    "position": [
+      0,
+      29.11,
+      114.13
+    ]
+  },
+  {
+    "label": "harvest",
+    "t": 16.12,
+    "stage": 2,
+    "realm": 0,
+    "xp": 72,
+    "coins": 41,
+    "hp": 252,
+    "boss": 1320,
+    "position": [
+      -79.85,
+      9.92,
+      45.08
+    ]
+  },
+  {
+    "label": "wolf",
+    "t": 22.82,
+    "stage": 3,
+    "realm": 0,
+    "xp": 141,
+    "coins": 63,
+    "hp": 252,
+    "boss": 1320,
+    "position": [
+      -102.52,
+      7.12,
+      28.55
+    ]
+  },
+  {
+    "label": "foundation",
+    "t": 22.82,
+    "stage": 3,
+    "realm": 1,
+    "xp": 21,
+    "coins": 21,
+    "hp": 341,
+    "boss": 1320,
+    "position": [
+      -102.52,
+      7.12,
+      28.55
+    ]
+  },
+  {
+    "label": "over-ruins",
+    "t": 34.57,
+    "stage": 3,
+    "realm": 1,
+    "xp": 21,
+    "coins": 21,
+    "hp": 341,
+    "boss": 1320,
+    "position": [
+      89.94,
+      55.44,
+      -151.33
+    ]
+  },
+  {
+    "label": "inspected",
+    "t": 36.07,
+    "stage": 4,
+    "realm": 1,
+    "xp": 63,
+    "coins": 40,
+    "hp": 341,
+    "boss": 1320,
+    "position": [
+      90,
+      17.74,
+      -151.37
+    ]
+  },
+  {
+    "label": "phase-two",
+    "t": 52.1,
+    "stage": 4,
+    "realm": 1,
+    "xp": 63,
+    "coins": 40,
+    "hp": 341,
+    "boss": 623,
+    "position": [
+      86.99,
+      14.09,
+      -179.52
+    ]
+  },
+  {
+    "label": "defeated",
+    "t": 58.8,
+    "stage": 5,
+    "realm": 1,
+    "xp": 311,
+    "coins": 155,
+    "hp": 307,
+    "boss": 0,
+    "position": [
+      87,
+      14.09,
+      -178.18
+    ]
+  },
+  {
+    "label": "reward",
+    "t": 60.02,
+    "stage": 6,
+    "realm": 1,
+    "xp": 531,
+    "coins": 281,
+    "hp": 342,
+    "boss": 0,
+    "position": [
+      0,
+      29.11,
+      113.94
+    ]
+  },
+  {
+    "label": "restored",
+    "t": 60.08,
+    "stage": 6,
+    "realm": 1,
+    "xp": 531,
+    "coins": 281,
+    "hp": 342,
+    "boss": 0,
+    "position": [
+      0,
+      29.11,
+      113.94
+    ]
+  }
+]

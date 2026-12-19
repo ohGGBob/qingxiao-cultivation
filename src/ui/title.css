@@ -1,0 +1,52 @@
+.overlay.mode-title{backdrop-filter:none;background:none}
+.opening{isolation:isolate;position:absolute;inset:0;color:#ffedc5;display:flex;align-items:center;overflow:hidden;background:linear-gradient(91deg,#061c2be6,#072c3bbd 19%,#06222e50 43%,transparent 67%),linear-gradient(0deg,#04203169,transparent 23%),linear-gradient(180deg,#0522373d,transparent 18%)}
+.opening:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 22% 40%,#0d30373d,transparent 48%);box-shadow:inset 0 0 60px #041c2a45}
+.title-side{display:flex;align-items:center;flex-direction:column;width:clamp(319px,min(40vw,71vh),710px);margin:0 0 5vh clamp(22px,4.77vw,148px)}
+.wordmark{position:relative;width:100%;color:#efda9e;filter:drop-shadow(0 5px 6px #051d25a1);margin-bottom:clamp(36px,7.21vh,103px)}
+.title-overline{display:flex;justify-content:center;align-items:center;gap:16px;margin-bottom:clamp(16px,3vh,40px)}
+.title-overline svg{width:23%;opacity:.91}
+.title-overline svg:last-child{transform:rotate(180deg)}
+.title-overline span{font:500 clamp(15px,1.34vw,25px) var(--serif);color:#ffe5af;letter-spacing:.39em;padding-left:.39em}
+.wordmark h1{position:relative;white-space:nowrap;font:400 clamp(74px,min(9.36vw,16.9vh),170px)/1.03 "STXingkai","华文行楷","STKaiti","KaiTi",var(--serif);margin:0;text-align:center;display:flex;justify-content:center}
+.wordmark h1 span{display:inline-block;padding:.06em .03em .07em;margin:0 -.041em;color:#fff8db;background:linear-gradient(161deg,#fffdf0 9%,#ffedbd 58%,#dca960);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}
+.wordmark h1 span:nth-child(1){transform:translateY(-.047em) rotate(-7deg) scale(1.09)}
+.wordmark h1 span:nth-child(2){transform:translateY(.05em) rotate(1deg)}
+.wordmark h1 span:nth-child(3){transform:translateY(-.098em) rotate(-6deg) scale(.956)}
+.wordmark h1 span:nth-child(4){transform:translateY(.05em) scale(1.045)}
+.wordmark h1 i{display:block;position:absolute;right:0;top:-10%;font:600 clamp(13px,1.16vw,22px) var(--kai);letter-spacing:.02em;writing-mode:vertical-rl;color:#ffedc2;background:#bb4930;border:1px solid #f9ad7c;outline:1px solid #b53321;box-shadow:inset 0 0 0 2px #a0352d;padding:5px 3px;border-radius:3px;transform:rotate(6deg)}
+.title-sword{display:block;width:87%;margin:-.1em auto 0;opacity:.97}
+.entry-list{width:73%;display:flex;align-items:center;flex-direction:column;filter:drop-shadow(0 2px 5px #071e2d66)}
+.start-game{position:relative;display:flex;align-items:center;justify-content:center;gap:clamp(16px,2.1vw,35px);padding:0 20px;height:clamp(51px,7.47vh,81px);width:100%;color:#173c40;font:700 clamp(21px,1.88vw,35px) var(--serif);background:linear-gradient(95deg,#cda969,#ffedbd 23%,#f6dfab 77%,#ceac70);clip-path:polygon(0 50%,5% 28%,6.5% 0,93.5% 0,95% 28%,100% 50%,95% 72%,93.5% 100%,6.5% 100%,5% 72%);transition:filter .24s,transform .24s}
+.start-game span{letter-spacing:.33em;padding-left:.33em}
+.start-game svg{color:#98723b}
+.start-game:before{content:"";position:absolute;inset:5px 8.5%;border-block:1px solid #87642e88}
+.start-game:hover,.start-game:focus-visible{filter:brightness(1.1);transform:scale(1.026)}
+.saved-copy{color:#efdcb4;text-shadow:0 1px 5px #041b24;font-size:13px;letter-spacing:.055em;padding-top:9px}
+.entry-line{display:flex;width:100%;align-items:center;justify-content:center;position:relative;margin-top:12px;gap:6%}
+.title-option.ink-btn{border:0;color:#fff1d4;font:500 clamp(15px,1.24vw,24px) var(--serif);background:transparent;white-space:nowrap;padding:7px 0;text-shadow:0 1px 5px #0e252a;min-width:37%;min-height:37px}
+.title-option.ink-btn:not(:disabled):hover{background:transparent;box-shadow:none;color:white}
+.title-option:after{content:"";position:absolute;bottom:1px;height:1px;left:0;right:0;background:linear-gradient(90deg,transparent,#ffebae,transparent);transform:scaleX(0);transition:transform .21s}
+.title-option:hover:after{transform:scaleX(1)}
+.entry-line:before{content:"";position:absolute;left:50%;height:15px;width:1px;background:#f7d99591}
+.opening footer{position:absolute;bottom:4.04vh;left:5.84vw;font:13px var(--serif);letter-spacing:.16em;color:#f9edc7cc}
+.opening footer span{color:#f8e3acbd}
+.settings-panel,.guide-panel{width:min(825px,94vw);padding:clamp(25px,4vh,42px) clamp(27px,3.34vw,54px);overflow:auto}
+.setting-group{display:grid;grid-template-columns:1fr 1fr;gap:10px 33px;margin:18px 0 6px}
+.setting-group>h3{grid-column:1/-1;margin-top:8px;border-bottom:1px solid #99875552;padding-bottom:6px}
+.setting-field{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:33px}
+.setting-field span{white-space:nowrap}
+.setting-field output{width:3.3em;text-align:right;white-space:nowrap}
+.setting-field input[type=range]{flex:1;accent-color:#1d695f;min-width:60px;max-width:190px}
+.setting-field select{border:1px solid #aa996c;background:#fff9ea;width:57%;padding:5px 13px;cursor:pointer}
+.setting-field input[type=checkbox]{appearance:none;background:#a9b6ac;border-radius:22px;border:1px solid #879a8d;width:43px;height:23px;position:relative;cursor:pointer}
+.setting-field input[type=checkbox]:checked{background:#21645a;border-color:#12564c}
+.setting-field input[type=checkbox]:before{content:"";position:absolute;left:2px;top:2px;width:17px;height:17px;background:#fff5d3;box-shadow:0 1px 4px #25434249;border-radius:50%;transition:left .22s}
+.setting-field input[type=checkbox]:checked:before{left:22px}
+.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 28px;margin:17px 0}
+.guide-grid article{padding:9px 0;border-top:1px solid #a8a68155}.guide-grid h3{margin-bottom:8px}
+.guide-grid article div{display:flex;gap:9px;align-items:center;margin-bottom:8px}
+.guide-grid kbd{min-width:58px;font-size:13px}
+.guide-panel .help-copy{color:var(--jade);font-size:14px;line-height:1.8}
+@media(max-width:780px){.title-side{margin-left:4vw;width:max(286px,43vw)}.wordmark h1{font-size:9vw}.entry-list{width:91%}.title-overline{gap:6px}.guide-grid,.setting-group{grid-template-columns:1fr}.opening{background:linear-gradient(90deg,#061d2bde,#0d2b389c 51%,transparent)}}
+@media(max-height:520px){.title-side{margin-top:18px}.title-overline{margin-bottom:9px}.title-sword{height:18px}.wordmark{margin-bottom:22px}.wordmark h1{font-size:15vh}.entry-line{margin-top:3px}.opening footer{display:none}}
+@media(max-aspect-ratio:4/5){.opening{align-items:flex-end;background:linear-gradient(0deg,#052331eb 18%,#0523317a 50%,transparent)}.title-side{width:76vw;margin:0 auto 12vh}.wordmark{margin-bottom:24px}.wordmark h1{font-size:17vw}}

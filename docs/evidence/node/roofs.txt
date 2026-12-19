@@ -1,0 +1,10 @@
+青岚山门 average 0.011 max 0.011 0.32,0.16,37.957,37.968
+凌霄殿 average 0.012 max 0.027 0.67,0.34,42.964,42.938
+丹霞阁 average 0.012 max 0.04 0.67,0.16,36.598,36.557
+藏经楼 average 0.011 max 0.014 0.67,0.16,36.169,36.183
+听松居 average 0.011 max 0.011 0.94,0.34,35.162,35.173
+弟子舍 average 0.012 max 0.032 0.67,0.16,36.515,36.483
+观云亭 average 0.015 max 0.06 0.32,0.34,35.132,35.072
+云上仙阙 average 0.016 max 0.077 0.94,0.93,112.299,112.377
+roof samples 192
+Node-only simulation · native capture, release and audio-device attempts 0

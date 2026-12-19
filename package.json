@@ -1,0 +1,35 @@
+{
+  "name": "qingxiao-cultivation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "青霄问道 · 云岫山脉",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5187 --strictPort",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build && node scripts/portable.mjs --paired",
+    "portable": "node scripts/portable.mjs",
+    "package": "npm run test:release && node scripts/package.mjs",
+    "test:systems": "node tests/systems.mjs",
+    "test:all": "node tests/node-checks.mjs",
+    "test:journey": "node tests/campaign.mjs",
+    "test:release": "node tests/standalone.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4186 --strictPort",
+    "test": "node tests/systems.mjs && node tests/input.mjs",
+    "test:smoke": "node tests/flow.mjs",
+    "test:install-shell": "node node_modules/playwright-core/cli.js install chromium-headless-shell"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^0.1.80",
+    "@types/three": "^0.180.0",
+    "fflate": "0.8.4",
+    "linkedom": "^0.18.12",
+    "playwright-core": "^1.66.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}

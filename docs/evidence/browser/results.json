@@ -1,0 +1,84 @@
+{
+  "started": "2026-12-19T09:25:49.796Z",
+  "tests": [
+    {
+      "name": "systems",
+      "ok": true,
+      "seconds": 1.6,
+      "warnings": 0
+    },
+    {
+      "name": "smoke",
+      "ok": true,
+      "seconds": 9.1,
+      "warnings": 0
+    },
+    {
+      "name": "ground",
+      "ok": true,
+      "seconds": 7.2,
+      "warnings": 0
+    },
+    {
+      "name": "travel",
+      "ok": true,
+      "seconds": 15.8,
+      "warnings": 0
+    },
+    {
+      "name": "sky",
+      "ok": true,
+      "seconds": 19.1,
+      "warnings": 0
+    },
+    {
+      "name": "fight",
+      "ok": true,
+      "seconds": 16.7,
+      "warnings": 0
+    },
+    {
+      "name": "encounters",
+      "ok": true,
+      "seconds": 17.1,
+      "warnings": 0
+    },
+    {
+      "name": "duel",
+      "ok": true,
+      "seconds": 30.6,
+      "warnings": 0
+    },
+    {
+      "name": "optional",
+      "ok": true,
+      "seconds": 18.1,
+      "warnings": 0
+    },
+    {
+      "name": "progress",
+      "ok": true,
+      "seconds": 17.6,
+      "warnings": 0
+    },
+    {
+      "name": "title",
+      "ok": true,
+      "seconds": 12.4,
+      "warnings": 0
+    },
+    {
+      "name": "audio",
+      "ok": true,
+      "seconds": 10.6,
+      "warnings": 0
+    },
+    {
+      "name": "screens",
+      "ok": true,
+      "seconds": 14.7,
+      "warnings": 0
+    }
+  ],
+  "updated": "2026-12-19T09:29:00.444Z"
+}

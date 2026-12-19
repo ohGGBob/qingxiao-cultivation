@@ -1,0 +1,29 @@
+boss leap HP 1320 player 252
+boss smash HP 1096 player 252
+boss quake HP 958 player 252
+boss leap HP 687 player 252
+boss enrage HP 641 player 252
+boss quake HP 511 player 252
+boss swipe HP 397 player 252
+boss smash HP 315 player 216
+boss quake HP 65 player 216
+{
+  result: {
+    damage: 1323,
+    reward: 1,
+    dodges: 4,
+    patterns: [
+      'leap',   'smash',
+      'quake',  'leap',
+      'enrage', 'quake',
+      'swipe',  'smash',
+      'quake'
+    ],
+    hp: 252,
+    end: 216,
+    boss: 0
+  },
+  seenPhase: true,
+  elapsed: 21354
+}
+PASS · console errors 0, warnings 0

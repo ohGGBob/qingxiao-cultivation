@@ -1,0 +1,4 @@
+PASS · stored-slot export and a fresh in-flight snapshot with denied local storage
+PASS · cancel, stale import ignored, session-only import, storage recovery and unchanged manual slot
+PASS · photo export request and denied download path, using dummy image bytes
+Node-only simulation · native capture, release and audio-device attempts 0

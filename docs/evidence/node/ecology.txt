@@ -1,0 +1,12 @@
+Cranes {
+  knots: 12300,
+  backwards: 0,
+  blocked: 0,
+  alignment: 0.9988,
+  steepest: 0.463,
+  lowest: 12.05
+}
+Non-traversable horizon vertices inside world 0 above terrain 0
+Deer 11 moved away 11 wet samples 0 max terrain error 0.00
+Wildlife mesh nodes 166 unique geometries 25 all triangles 69888
+Node-only simulation · native capture, release and audio-device attempts 0

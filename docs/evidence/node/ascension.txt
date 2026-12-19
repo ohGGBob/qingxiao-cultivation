@@ -1,0 +1,27 @@
+realm 0 air steps 0 swords 12 stats 252 25
+one pass yield 3470 1099 {
+  health: 7,
+  mana: 5,
+  dew: 28,
+  lotus: 23,
+  orchid: 22,
+  bell: 1,
+  lakeSong: 1,
+  jade: 8,
+  pendant: 1,
+  fire: 9,
+  highSword: 1,
+  fang: 9,
+  bone: 6,
+  heart: 1,
+  mirror: 1,
+  jadeWind: 1
+}
+realm 1 air steps 1 swords 14 stats 341 33
+realm 2 air steps 1 swords 14 stats 454 45
+realm 3 air steps 1 swords 16 stats 587 60
+realm 4 air steps 2 swords 20 stats 763 81
+PASS · configured reward supply covers all realm gates. Remaining 390 288
+PASS · all 21 items have acquisition paths through production rewards or recipes
+CPU studio stages 1300 396
+Node-only simulation · native capture, release and audio-device attempts 0

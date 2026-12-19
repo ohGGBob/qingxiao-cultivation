@@ -1,0 +1,101 @@
+[
+  {
+    "label": "idle",
+    "setup": 0,
+    "worst": 21.4,
+    "framesOver50": 0,
+    "programs": 0,
+    "call": 368,
+    "tri": 1194966
+  },
+  {
+    "label": "medium",
+    "setup": 0.5,
+    "worst": 22.3,
+    "framesOver50": 0,
+    "programs": 0,
+    "call": 315,
+    "tri": 1041634
+  },
+  {
+    "label": "low",
+    "setup": 0.3,
+    "worst": 18.7,
+    "framesOver50": 0,
+    "programs": 0,
+    "call": 255,
+    "tri": 883159
+  },
+  {
+    "label": "high",
+    "setup": 0.2,
+    "worst": 24.8,
+    "framesOver50": 0,
+    "programs": 0,
+    "call": 368,
+    "tri": 1194966
+  },
+  {
+    "label": "slash",
+    "setup": 0.2,
+    "worst": 17.9,
+    "framesOver50": 0,
+    "programs": 0,
+    "call": 370,
+    "tri": 1196118
+  },
+  {
+    "label": "drift",
+    "setup": 0.7,
+    "worst": 23.8,
+    "framesOver50": 0,
+    "programs": 0,
+    "call": 372,
+    "tri": 1196000
+  },
+  {
+    "label": "cast",
+    "setup": 0.5,
+    "worst": 22.1,
+    "framesOver50": 0,
+    "programs": 0,
+    "call": 403,
+    "tri": 1273498
+  },
+  {
+    "label": "enter valley",
+    "setup": 0.1,
+    "worst": 66.8,
+    "framesOver50": 1,
+    "programs": 0,
+    "call": 404,
+    "tri": 1255907
+  },
+  {
+    "label": "boss",
+    "setup": 0.1,
+    "worst": 359.2,
+    "framesOver50": 1,
+    "programs": 0,
+    "call": 219,
+    "tri": 516278
+  },
+  {
+    "label": "switch low again",
+    "setup": 0.3,
+    "worst": 20,
+    "framesOver50": 0,
+    "programs": 0,
+    "call": 168,
+    "tri": 387588
+  },
+  {
+    "label": "switch high again",
+    "setup": 0.2,
+    "worst": 28.5,
+    "framesOver50": 0,
+    "programs": 0,
+    "call": 217,
+    "tri": 521824
+  }
+]

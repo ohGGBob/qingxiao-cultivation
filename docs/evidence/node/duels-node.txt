@@ -1,0 +1,7 @@
+PASS · three-hit chain, strike costs, wolf reward [ 23, 29, 17, 45, 23 ]
+PASS · target lock, projectile, charging, sword array, cooldown and burst
+PASS · brute maul 27
+PASS · spirit throw 18
+PASS · projectile intercepted by gate post
+PASS · guardian kills player, no dead save, revival and retained items
+Node-only simulation · native capture, release and audio-device attempts 0

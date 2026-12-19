@@ -1,0 +1,2 @@
+PASS · 120 input cycles, native capture/release count 0/0. Separate test guard is non-writable.
+PASS · stand-alone visual scripts require explicit opt-in, no desktop fallback.

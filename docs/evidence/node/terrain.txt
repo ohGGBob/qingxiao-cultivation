@@ -1,0 +1,5 @@
+PASS · routes 14 max deviation 0.110 max step 0.306
+PASS · interactions 71 camera locations 6492
+PASS · landings 140 including interaction on top of the tablet
+PASS · map boundary, terrain sweep steps 204000 and four speeds against 3.5:1 incline
+Node-only simulation · native capture, release and audio-device attempts 0

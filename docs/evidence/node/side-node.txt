@@ -1,0 +1,5 @@
+PASS · practice posts receive melee and projectile hits, no farming XP 4 161
+PASS · buy, sell, brew, two teachings, relic and affinity
+PASS · spring cave bell acquired once, equipped and saved, Qi +24, regen +2.5
+PASS · eight caches and one-time rewards, sword manual and ultimate rank
+Node-only simulation · native capture, release and audio-device attempts 0

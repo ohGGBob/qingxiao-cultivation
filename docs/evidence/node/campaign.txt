@@ -1,0 +1,13 @@
+new 0 0 0 32 [ 0, 29.11, 121 ]
+accepted 1 0 18 32 [ 0, 29.11, 114.13 ]
+harvest 2 0 72 41 [ -79.85, 9.92, 45.08 ]
+wolf 3 0 141 63 [ -102.52, 7.12, 28.55 ]
+foundation 3 1 21 21 [ -102.52, 7.12, 28.55 ]
+over-ruins 3 1 21 21 [ 89.94, 55.44, -151.33 ]
+inspected 4 1 63 40 [ 90, 17.74, -151.37 ]
+phase-two 4 1 63 40 [ 86.99, 14.09, -179.52 ]
+defeated 5 1 311 155 [ 87, 14.09, -178.18 ]
+reward 6 1 531 281 [ 0, 29.11, 113.94 ]
+restored 6 1 531 281 [ 0, 29.11, 113.94 ]
+PASS · uninterrupted simulation through all five stages and title restore
+Node-only simulation · native capture, release and audio-device attempts 0

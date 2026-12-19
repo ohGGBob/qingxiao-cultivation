@@ -1,0 +1,5 @@
+PASS · placed and cleared map pin, saved sky altitude, tracked both side routes and returned to main quest
+PASS · switch away saves and pauses, hidden tab has no render calls, explicit resume
+PASS · still camera presets, virtual orbit, no-UI export request and return
+PASS · title, controls, dialogue, seven menus, flight, local restore and portable save round-trip
+Node-only simulation · native capture, release and audio-device attempts 0
